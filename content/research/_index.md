@@ -42,6 +42,7 @@ My research interests lie in sequential decision-making, world modeling, causal 
   authors="Kim, R. C., Zhu, J., Zabih, R., & Santacatterina, M."
   project="https://adigen-rt.github.io/"
   status="In submission"
+  highlight="Selected for the Netflix Workshop on AI and Causal Inference, ACIC 2027"
   arxiv="2606.07399"
 >}}
 
